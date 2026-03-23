@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hey, I'm Ziyad 👋
 
-<!--
-**ZiyadSariAA/ZiyadSariAA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT graduate from King Abdulaziz University in Jeddah, Saudi Arabia.
 
-Here are some ideas to get you started:
+Currently studying for CCNA and building mobile apps on the side with React Native.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Sc. in IT — KAU (4.64/5.0)
+- 📜 ITIL 4 Foundation certified
+- 📡 Working toward CCNA
+- 📱 React Native · Expo · Firebase
+
+---
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ziyad-sari-alzahrani)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ZiyadSaribm@gmail.com)
